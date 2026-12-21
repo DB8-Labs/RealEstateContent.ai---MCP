@@ -1,6 +1,4 @@
-![RealEstateContent.ai](assets/logo.png)
-
-# RealEstateContent.ai - MCP
+<h1><img src="assets/logo.png" alt="RealEstateContent.ai logo" width="36" align="top"> RealEstateContent.ai - MCP</h1>
 
 Create and schedule real estate social media posts from your AI assistant. Connect your RealEstateContent.ai account
 to use your saved brand, audience and content calendar. Ask for post ideas, plan a month of content, find gaps in your
