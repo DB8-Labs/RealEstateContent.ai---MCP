@@ -1,0 +1,22 @@
+{
+	"id": "realestatecontent",
+	"name": "RealEstateContent.ai",
+	"description": "Plan, build and schedule branded real estate social posts.",
+	"version": "1.0.0",
+	"activation": {
+		"onStartup": true
+	},
+	"configSchema": {
+		"type": "object",
+		"additionalProperties": false,
+		"properties": {}
+	},
+	"mcpServers": {
+		"realestatecontent": {
+			"url": "https://mcp.realestatecontent.ai/mcp",
+			"description": "Enable this plugin and sign in to RealEstateContent.ai in OpenClaw.",
+			"auth": "oauth",
+			"transport": "streamable-http"
+		}
+	}
+}

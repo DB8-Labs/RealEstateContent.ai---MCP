@@ -1,0 +1,62 @@
+{
+	"name": "@realestatecontent/realestatecontent",
+	"version": "1.0.0",
+	"description": "Plan, build and schedule branded real estate social posts from OpenClaw",
+	"author": {
+		"name": "RealEstateContent.ai",
+		"url": "https://www.realestatecontent.ai"
+	},
+	"type": "module",
+	"files": [
+		"index.js",
+		"openclaw.plugin.json",
+		"assets",
+		"README.md",
+		"LICENSE"
+	],
+	"peerDependencies": {
+		"openclaw": ">=2026.11.10"
+	},
+	"peerDependenciesMeta": {
+		"openclaw": {
+			"optional": true
+		}
+	},
+	"openclaw": {
+		"extensions": [
+			"./index.js"
+		],
+		"hostTargets": [
+			"openclaw"
+		],
+		"compat": {
+			"pluginApi": ">=2026.11.10",
+			"minGatewayVersion": "2026.11.10"
+		},
+		"install": {
+			"clawhubSpec": "clawhub:@realestatecontent/realestatecontent",
+			"defaultChoice": "clawhub",
+			"minHostVersion": ">=2026.11.10"
+		},
+		"release": {
+			"publishToClawHub": true
+		},
+		"build": {
+			"openclawVersion": "2026.11.10",
+			"pluginSdkVersion": "2026.11.10"
+		}
+	},
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/DB8-Labs/RealEstateContent.ai---MCP.git"
+	},
+	"homepage": "https://www.realestatecontent.ai/mcp/",
+	"keywords": [
+		"openclaw",
+		"mcp",
+		"real-estate",
+		"social-media",
+		"content-calendar"
+	]
+}

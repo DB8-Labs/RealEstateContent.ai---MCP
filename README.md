@@ -5,8 +5,8 @@ to use your saved brand, audience and content calendar. Ask for post ideas, plan
 calendar, and review and schedule posts across your connected social accounts.
 
 This repository holds the public listing details for the hosted RealEstateContent.ai MCP server: this README, the
-[MCP Registry entry](server.json) and the logo. The server is hosted by RealEstateContent.ai, so there is nothing to
-install or run.
+[MCP Registry entry](server.json), the logo and the [OpenClaw package](openclaw.plugin.json). The server is hosted by
+RealEstateContent.ai, so there is no server to install or run.
 
 ## Connection
 
@@ -56,6 +56,17 @@ Then open `/mcp` in Claude Code and choose Authenticate to sign in through your 
 codex mcp add realestatecontent --url https://mcp.realestatecontent.ai/mcp
 codex mcp login realestatecontent
 ```
+
+### OpenClaw
+
+Requires OpenClaw 2026.11.10 or later.
+
+```bash
+openclaw plugins install clawhub:@realestatecontent/realestatecontent
+```
+
+Then open **RealEstateContent.ai** under **Plugins** in OpenClaw's Settings and choose **Sign in**. Sign in from Settings
+on the machine that runs your OpenClaw Gateway.
 
 ### ChatGPT and Claude
 
